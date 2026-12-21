@@ -403,14 +403,6 @@
   dependencies:
     fontkitten "^1.0.3"
 
-"@clack/core@1.5.1":
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/@clack/core/-/core-1.5.1.tgz#2a071e7f47c2875814da8069ebb8100ac042d7aa"
-  integrity sha512-iHTrHA8MtVuLl2TfZySmcKv1qO2PoyC9Z7pfSDozEuV5vtY3/wcOPKJXlqJ5Oq2Cx5DDGQGAMVx6HZfRRoVEbQ==
-  dependencies:
-    fast-wrap-ansi "^0.2.0"
-    sisteransi "^1.0.5"
-
 "@clack/core@1.6.0":
   version "1.6.0"
   resolved "https://registry.yarnpkg.com/@clack/core/-/core-1.6.0.tgz#943babea58496602d92666be05ac14d1a703ab9b"
@@ -420,17 +412,7 @@
     fast-wrap-ansi "^0.2.0"
     sisteransi "^2.0.0"
 
-"@clack/prompts@1.8.1", "@clack/prompts@^1.7.0":
-  version "1.8.1"
-  resolved "https://registry.yarnpkg.com/@clack/prompts/-/prompts-1.8.1.tgz#39a134cae495843904b57cc1e8300ead81ae7830"
-  integrity sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==
-  dependencies:
-    "@clack/core" "1.5.1"
-    fast-string-width "^3.0.2"
-    fast-wrap-ansi "^0.2.0"
-    sisteransi "^1.0.5"
-
-"@clack/prompts@^1.9.0":
+"@clack/prompts@1.9.0", "@clack/prompts@^1.7.0", "@clack/prompts@^1.9.0":
   version "1.9.0"
   resolved "https://registry.yarnpkg.com/@clack/prompts/-/prompts-1.9.0.tgz#23dfad8d03bf58330fc54a88f82e20d5fb7d110a"
   integrity sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==
@@ -1220,7 +1202,7 @@
     tinyglobby "^0.2.17"
     ufo "^1.6.4"
 
-"@nuxt/kit@4.7.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.2", "@nuxt/kit@^4.6.3", "@nuxt/kit@^4.6.4", "@nuxt/kit@^4.7.0", "@nuxt/kit@^4.7.1":
+"@nuxt/kit@4.7.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.2", "@nuxt/kit@^4.6.4", "@nuxt/kit@^4.7.0", "@nuxt/kit@^4.7.1":
   version "4.7.1"
   resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
   integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
@@ -1344,36 +1326,36 @@
     rc9 "^3.1.0"
     std-env "^4.3.0"
 
-"@nuxt/test-utils@^4.0.0", "@nuxt/test-utils@^4.4.0":
-  version "4.4.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/test-utils/-/test-utils-4.4.0.tgz#dda10b26dc86f5b5ebb8a7663da1b276058fd736"
-  integrity sha512-ptXsLEdlh676GVNDwFiFjAbttuTRUq3MBlJFGYqQQK4+IKS2Qo9dhxjqkckxFIuIoy5VjquZVARq+q+yKQR/6w==
+"@nuxt/test-utils@^4.0.0", "@nuxt/test-utils@^4.5.0":
+  version "4.5.0"
+  resolved "https://registry.yarnpkg.com/@nuxt/test-utils/-/test-utils-4.5.0.tgz#50483d9c7296afd25bc458140e2306449ae8d367"
+  integrity sha512-f+dZAoMuf8MIT6HQyzFlgACrIyskt27P+2BHoX3HT4dYWCLla8XL1yPpV76/uA0Ep3ky+SRnW/iD1rSQ8cwW9A==
   dependencies:
-    "@clack/prompts" "1.8.1"
+    "@clack/prompts" "1.9.0"
     "@nuxt/devtools-kit" "^3.4.4"
-    "@nuxt/kit" "^4.6.3"
+    "@nuxt/kit" "^4.7.1"
     consola "^3.4.2"
     defu "^6.1.7"
     exsolve "^1.2.0"
-    fake-indexeddb "^6.2.7"
+    fake-indexeddb "^6.2.9"
     get-port-please "^3.2.0"
     magic-string "^1.4.5"
     ofetch "^1.5.1"
     oxc-walker "^1.1.1"
-    package-manager-detector "^1.9.0"
+    package-manager-detector "^1.10.0"
     pathe "^2.0.3"
     perfect-debounce "^2.1.0"
     radix3 "^1.1.2"
     std-env "^4.3.0"
-    tinyexec "^1.3.1"
+    tinyexec "^1.5.1"
     ufo "^1.6.4"
     unplugin "^3.7.0"
     vitest-environment-nuxt "2.0.0"
 
-"@nuxt/ui@^4.13.1":
-  version "4.13.1"
-  resolved "https://registry.yarnpkg.com/@nuxt/ui/-/ui-4.13.1.tgz#bd5f20aeb9a34e5c5c9d3ea14a6b1e84f1ea3f3e"
-  integrity sha512-tpRFyjqwev8PzLsIjCRPhMmjs/H2WYKW2fFw52L388cNeZ0m/3mtqEnbMj2kOv9zJ9NByZELOXYkOHZDvIgABw==
+"@nuxt/ui@^4.13.3":
+  version "4.13.3"
+  resolved "https://registry.yarnpkg.com/@nuxt/ui/-/ui-4.13.3.tgz#c46744b42ffaf5843af2ad694f576fd72efd8ebd"
+  integrity sha512-XQmJKGuUzc3b1U8AfjoaaAQ8rNT8+UiPeOyqK0yCi6pQf/jbpyEpzdFuqsJLxeZ5NbgHv8quB692Ef6hMRmJYg==
   dependencies:
     "@floating-ui/dom" "^1.8.0"
     "@iconify/vue" "^5.0.5"
@@ -1528,147 +1510,147 @@
     napi-wasm "^1.1.0"
     picomatch "^4.0.4"
 
-"@percy/cli-app@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-app/-/cli-app-1.33.1.tgz#01116d615967ec8966c6fc2d2756e37397015077"
-  integrity sha512-u2ZN8+0LD9btphRSQDrRzFBk6r05pNM7Rw2kU7JBWX9Nl2XIen7lcys0m1x2ReS1f/yA8rrBMmmOSgAoAMXD9w==
+"@percy/cli-app@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-app/-/cli-app-1.33.2.tgz#52b6f6d596038d578a199b0eb8d93ec9778d8af3"
+  integrity sha512-5Z+2sdsilQjkvI7DpJHm+cDK4dWMcXM42zBVXFDnDI3Wo40x5Ph0k5T7sYG1wpEWIDkzvjJG21GDtTBwGKmD7A==
   dependencies:
-    "@percy/cli-command" "1.33.1"
-    "@percy/cli-exec" "1.33.1"
+    "@percy/cli-command" "1.33.2"
+    "@percy/cli-exec" "1.33.2"
 
-"@percy/cli-build@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-build/-/cli-build-1.33.1.tgz#db122c4ebf211a526a36fe77fb4da5293cd08e26"
-  integrity sha512-WtQTb+aFI8rKpoD1cqewMVFGzC8pDgbgDuWucrPJpnA6J75mtQB+aHAq6vdUljWDdaZGfDwQmqQW7flMBk0J9A==
+"@percy/cli-build@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-build/-/cli-build-1.33.2.tgz#6236babf96a855ac8933e572c05a325317502a9b"
+  integrity sha512-pSGI+1g0UkmKzbUQTdnGZw5uI13lI4cApjf8DSOhG9CiGXCpbBX/KTjypo20MyMHCW2nCwWmFTTGivJq/WC4CA==
   dependencies:
-    "@percy/cli-command" "1.33.1"
+    "@percy/cli-command" "1.33.2"
 
-"@percy/cli-command@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-command/-/cli-command-1.33.1.tgz#725241be14b0e15e6b5e8ef35077b1e117810ead"
-  integrity sha512-qh9xQ8Xbf53jItbGEWvhzhXkwI6Rw2yTmQr1vAzINVUhcYl+7tovhpUaRSXl6I3jRiMDiCoJ0wPRnWdO3LB6vg==
+"@percy/cli-command@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-command/-/cli-command-1.33.2.tgz#53ab235aa76b5bda39187c3db6ae0a6300e8226c"
+  integrity sha512-vKikC0YN6sp3/ck87aPoAPx+7Dq+XDp7e7FqlTr+4s3r+TMXTu2zRV66FBQZzp0t71FLmrpeNCzm7AAHdbgXJQ==
   dependencies:
-    "@percy/config" "1.33.1"
-    "@percy/core" "1.33.1"
-    "@percy/logger" "1.33.1"
+    "@percy/config" "1.33.2"
+    "@percy/core" "1.33.2"
+    "@percy/logger" "1.33.2"
     glob-to-regexp "^0.4.1"
   optionalDependencies:
     snyk-nodejs-lockfile-parser "2.10.4"
 
-"@percy/cli-config@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-config/-/cli-config-1.33.1.tgz#0843474dc13816f9b7fbda6b9724dfcc3f339441"
-  integrity sha512-y4FwEnapAarEIlBl5f+iHWwSfdO1md3aAt7ZaUEwI1l426jm6TV44WAKuc4m51VDoikp1gQIWUGEIMfKwsGrrQ==
+"@percy/cli-config@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-config/-/cli-config-1.33.2.tgz#94168793f8b57818fd2a69b87a3bec604ccb06dd"
+  integrity sha512-lbX0idHWc8GukLLKORxBhitqziNnWoOeNkV2xDkbZWEnl/0fDqGPGqaXhyd+B49oqiu6CJLbpL0oQMf4IMVsYw==
   dependencies:
-    "@percy/cli-command" "1.33.1"
+    "@percy/cli-command" "1.33.2"
 
-"@percy/cli-doctor@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-doctor/-/cli-doctor-1.33.1.tgz#4cd526788b0dc85dd87cbb67d7486a04bba8dfff"
-  integrity sha512-j8CDCxoP5sNfM8mNlAsh9OH4IWam+NofdiKRE51WVskFZ8AGuEb3HbNaIY7YuV4AStOIYTs/3nMI/NHs8iKoQQ==
+"@percy/cli-doctor@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-doctor/-/cli-doctor-1.33.2.tgz#5999f271ff86496d874ada16a8fe892849fd144c"
+  integrity sha512-BbLLKGfogirMqSyWQ+ybv+YZlLGuLUv+A1w2vPSPMTGouwiuvUgB5IkofWgL6bhzKOCU6RKkgtblLjDIdRc8fQ==
   dependencies:
-    "@percy/cli-command" "1.33.1"
-    "@percy/client" "1.33.1"
-    "@percy/config" "1.33.1"
-    "@percy/core" "1.33.1"
-    "@percy/env" "1.33.1"
-    "@percy/logger" "1.33.1"
-    "@percy/monitoring" "1.33.1"
-    minimatch "^9.0.0"
+    "@percy/cli-command" "1.33.2"
+    "@percy/client" "1.33.2"
+    "@percy/config" "1.33.2"
+    "@percy/core" "1.33.2"
+    "@percy/env" "1.33.2"
+    "@percy/logger" "1.33.2"
+    "@percy/monitoring" "1.33.2"
+    minimatch "^5.1.9"
     ws "^8.17.1"
 
-"@percy/cli-exec@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-exec/-/cli-exec-1.33.1.tgz#39c22e3ce9c18416f4e2346c427a3d85d48eab27"
-  integrity sha512-OK0kZUp9N2czq8oustKbhhOHtR1HrIRWvlRlXEA2XBrWZ6ODK0tBVmdPpP3NTJmeVGHOHk3qVRsBGwz98rwxSQ==
+"@percy/cli-exec@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-exec/-/cli-exec-1.33.2.tgz#3cc63f9217f1b76c8e5881ea3342600b46d65f76"
+  integrity sha512-PwVbNvLScMSVb6tFv0wp6G51TZTF6sbdrPaRPKFYVr3tbxmHKDvb3WPaO5EjJ6Q2nqN+1dKmKTr4BzDbvBgcnw==
   dependencies:
-    "@percy/cli-command" "1.33.1"
-    "@percy/logger" "1.33.1"
+    "@percy/cli-command" "1.33.2"
+    "@percy/logger" "1.33.2"
     cross-spawn "^7.0.3"
     which "^2.0.2"
 
-"@percy/cli-pdf@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-pdf/-/cli-pdf-1.33.1.tgz#a4372f3a944756f4eca4a4eb407f8b1ab870e64a"
-  integrity sha512-yd6NRezKOtWMAnOWTcFTzdXflO6X5QuW/DFxHpSw1RT1UaTbZ2Ct+qeOTYnnnU2fSu0zFvmPTzY36/aLRVlsQg==
+"@percy/cli-pdf@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-pdf/-/cli-pdf-1.33.2.tgz#1f4650f20e56d2b3f28b299d62874d8d8f592264"
+  integrity sha512-ROjvGkI+8olNamiy9ndzDnPPELgtfCf1eq2zXzfqE5QjCwELBEuhT3PdQxvH5usILl8Swz3MKaUlvSU0qfn/Kg==
   dependencies:
-    "@percy/logger" "1.33.1"
+    "@percy/logger" "1.33.2"
   optionalDependencies:
     pdfjs-dist "^4.2.67"
 
-"@percy/cli-snapshot@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-snapshot/-/cli-snapshot-1.33.1.tgz#a3ade320a0f7ab58cdf68e10687d579dcc08b7a4"
-  integrity sha512-H/Q//bjctVf6WNBuMBcF/wBNcIMZjUpFLyuFuWrt7HrVCyQSriZmigkS5BVVSLrT4QUVWZ+QyDdm6nd7iQspQQ==
+"@percy/cli-snapshot@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-snapshot/-/cli-snapshot-1.33.2.tgz#6c555626fdcaafd2ad4f6ce7d60f89a9c029c45f"
+  integrity sha512-lrDFoWPqlbca/aqN+HwWK6orxY+KJ2iWc0G3Rv3vuGQE2YIz0h7IXfsdtJcOHerwX+IdeNcjZ0EcZX731S95tg==
   dependencies:
-    "@percy/cli-command" "1.33.1"
+    "@percy/cli-command" "1.33.2"
     yaml "^2.0.0"
 
-"@percy/cli-upload@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli-upload/-/cli-upload-1.33.1.tgz#a2811a53a2d1b44120265eaf1d42898e27d4a0e9"
-  integrity sha512-m9MdsycflR+nQjkRSsFONNTyt61CtL3DHRCySIN79KCmICsTWYHaUypcfflnCM+yuqpwhdaX37DeAne5nCdy/Q==
+"@percy/cli-upload@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli-upload/-/cli-upload-1.33.2.tgz#640cb29384d670e40118db204baecf6b53a15bf6"
+  integrity sha512-xyuWhs3K3oPwI1tbHfY+UXeIk7bQdQMk00KCrQ1awAXkrk1gsUsnL9qSO0nwQcp1TRXNDuXBxXnHtUmt4RjdCQ==
   dependencies:
-    "@percy/cli-command" "1.33.1"
+    "@percy/cli-command" "1.33.2"
     fast-glob "^3.2.11"
     probe-image-size "^7.3.0"
 
-"@percy/cli@^1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/cli/-/cli-1.33.1.tgz#750e111a6ddc5d2f7f69df33f223eb06eeffb320"
-  integrity sha512-8ZMJ0gJwWGqJLsemV470tyJ8k5JJiS2Y2FUmszEaIj6jwT0YJ1DGQ0KrtWwhCepfpchhdKvE2OydnJQt2oma9w==
+"@percy/cli@^1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/cli/-/cli-1.33.2.tgz#7654d60490070f037155d8da9e37f47d030897ad"
+  integrity sha512-mVyArwvV053wcXI68CQQz3oijy4JPlxvxTsgVt5bUw9PCaXVekX8ELCpR3LYu/dEvrEDBXsm3Rnkr7XbA95XEA==
   dependencies:
-    "@percy/cli-app" "1.33.1"
-    "@percy/cli-build" "1.33.1"
-    "@percy/cli-command" "1.33.1"
-    "@percy/cli-config" "1.33.1"
-    "@percy/cli-doctor" "1.33.1"
-    "@percy/cli-exec" "1.33.1"
-    "@percy/cli-snapshot" "1.33.1"
-    "@percy/cli-upload" "1.33.1"
-    "@percy/client" "1.33.1"
-    "@percy/logger" "1.33.1"
+    "@percy/cli-app" "1.33.2"
+    "@percy/cli-build" "1.33.2"
+    "@percy/cli-command" "1.33.2"
+    "@percy/cli-config" "1.33.2"
+    "@percy/cli-doctor" "1.33.2"
+    "@percy/cli-exec" "1.33.2"
+    "@percy/cli-snapshot" "1.33.2"
+    "@percy/cli-upload" "1.33.2"
+    "@percy/client" "1.33.2"
+    "@percy/logger" "1.33.2"
 
-"@percy/client@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/client/-/client-1.33.1.tgz#175bd3c75f6f88a7aa1dc1c48cd7238d1efca195"
-  integrity sha512-TR2hNvCfiaYeR2wbkvrPAJv3b/sxbSihsZDze/Sm3unioOK5GeIaXSno3SZ1g+GKWLsOWjR25IzcLsfPy7MUxA==
+"@percy/client@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/client/-/client-1.33.2.tgz#95dd16a736b3a21479a32589568774a49fd54967"
+  integrity sha512-F04G0JRgYz/4kSYLt9Ck9iT+R3+x7fBQLyTG7h+Or7HgxL/8Ln1j2YwBNSTUgRtimhJRiC4GyU8TeSNuCH1HJw==
   dependencies:
-    "@percy/config" "1.33.1"
-    "@percy/env" "1.33.1"
-    "@percy/logger" "1.33.1"
+    "@percy/config" "1.33.2"
+    "@percy/env" "1.33.2"
+    "@percy/logger" "1.33.2"
     pac-proxy-agent "^7.0.2"
     pako "^2.1.0"
 
-"@percy/config@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/config/-/config-1.33.1.tgz#e50c554e881ee25ccb7122c71ef5b5636cc21df8"
-  integrity sha512-2k6HvD4AVlLjdrySotfOb0t9KpHqmhz4d6i4SKU/5aUiH2cIOtm7KrTqNR77MBcZTZUC8ccztCYYVjFKiWaHtw==
+"@percy/config@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/config/-/config-1.33.2.tgz#fe13ac955e210f302efede35329eed2c0ca246ad"
+  integrity sha512-7TFCK/sTRhP13uBAQVk3NoP9qVNZuSBU8OTuW4hc7f2o60rOPNKr1CXMOhLsyNw2VxaeA7YQlhRgfj/0TtTCtA==
   dependencies:
-    "@percy/logger" "1.33.1"
+    "@percy/logger" "1.33.2"
     ajv "^8.6.2"
     cosmiconfig "^8.0.0"
     yaml "^2.0.0"
 
-"@percy/core@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/core/-/core-1.33.1.tgz#74149bd39becb75c1c436d63b10d2655309f5925"
-  integrity sha512-PjgtKZS1knlcyImpm7cQHeN0HtaLB1fJzXl6crIjF7iO0CKk+sKUtY2FGW5zdWUgpouoEX6PHoQ/uUeW/ziGNQ==
+"@percy/core@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/core/-/core-1.33.2.tgz#4a6a040cef9f406e225f62b80567c97dcca06763"
+  integrity sha512-/on9VcpfuFbBjFzImk+0e6SadzfcriRSEOM7AAdo4C/5nUYjk2BabaBvH63HZe0ahJQC8DAbJrugDpYl9fNr1g==
   dependencies:
     "@grpc/grpc-js" "^1.14.3"
     "@grpc/proto-loader" "^0.8.0"
-    "@percy/client" "1.33.1"
-    "@percy/config" "1.33.1"
-    "@percy/dom" "1.33.1"
-    "@percy/logger" "1.33.1"
-    "@percy/monitoring" "1.33.1"
-    "@percy/webdriver-utils" "1.33.1"
+    "@percy/client" "1.33.2"
+    "@percy/config" "1.33.2"
+    "@percy/dom" "1.33.2"
+    "@percy/logger" "1.33.2"
+    "@percy/monitoring" "1.33.2"
+    "@percy/webdriver-utils" "1.33.2"
     adm-zip "^0.6.0"
     busboy "^1.6.0"
     content-disposition "^0.5.4"
     cross-spawn "^7.0.3"
     fast-glob "^3.2.11"
-    fast-xml-parser "^4.4.1"
+    fast-xml-parser "^4.5.7"
     micromatch "^4.0.8"
     mime-types "^2.1.34"
     pako "^2.1.0"
@@ -1677,50 +1659,50 @@
     ws "^8.17.1"
     yaml "^2.4.1"
   optionalDependencies:
-    "@percy/cli-doctor" "1.33.1"
-    "@percy/cli-pdf" "1.33.1"
+    "@percy/cli-doctor" "1.33.2"
+    "@percy/cli-pdf" "1.33.2"
 
-"@percy/dom@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/dom/-/dom-1.33.1.tgz#d99b4eb10930cb5daf17eac1b12923e1e03542f8"
-  integrity sha512-nvoedSDwPc6JfLWfCCHzhiIBbOLPlljYsqDZUDD3v4LC3Qm14aEDZ8/4t0Nfl1Af6MITAiyzztNRvh6baZARdQ==
+"@percy/dom@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/dom/-/dom-1.33.2.tgz#2f4c0b0d5902e8c98f6a35372ed8178b4e7b1a8e"
+  integrity sha512-s8soIRoRqDzHcT2+Dq5D8QhyApdeceTXnXvEfet9BJCMtZxAps7JNXijnUvL4Q5sKVgkauXv93bDk6kJfztVLQ==
 
-"@percy/env@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/env/-/env-1.33.1.tgz#7c890136ff89d5eb8f54d26f350798a41a556953"
-  integrity sha512-Sm7QrInP0ze1uOegR/8fwDV5zUgucAlc1cBYy/8n7ghxvVZPv2bLXzaAvUrP3YT1whZU1+VbYLMrY0AP86KDNw==
+"@percy/env@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/env/-/env-1.33.2.tgz#23151f66bcc2a2baaf0ca31d34df52003c099fa6"
+  integrity sha512-cNdqeEpbKNf7AJRo+ofXD1h9csD0wS6sdawPgeND3b1o2r0YHj0k68K409H+oV24dtAddLpI9LGJZNbtNHLSmQ==
   dependencies:
-    "@percy/logger" "1.33.1"
+    "@percy/logger" "1.33.2"
 
-"@percy/logger@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/logger/-/logger-1.33.1.tgz#cce01624e46fa8ad4bb04eda486eb6c6491b8f3a"
-  integrity sha512-i5LG6KSNLAQh6ii+7ddM5MOG2rbSkX5tFoauSZDO5GT59NJ0hcUKtqsZwQZDBzPHvZC6eMcP/zZdrWdmAjN5vg==
+"@percy/logger@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/logger/-/logger-1.33.2.tgz#72b3e9a7bc2267f30da7dd95b84587737c2bf416"
+  integrity sha512-APIjTMzORYrPz94WockJTq5d3JTXkHX6kQOTZ9sKd1g7pdrGcjXX9zBa4QH/2vAXnFSVlrjn/htWktYwgfCVRA==
 
-"@percy/monitoring@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/monitoring/-/monitoring-1.33.1.tgz#fc16c4861ece148977f73e1eeb89061c5846f785"
-  integrity sha512-eyrpfh0jhHu2QPR2dD5KLT52ppEzdLizK+lRxSAfCb/A0QDhpWkDmDL38G8/lCdP2MUGgzrSyLfHWvafhi2fLQ==
+"@percy/monitoring@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/monitoring/-/monitoring-1.33.2.tgz#74d58d90cb8a3e94cf52282e4f89a8b6c7f5998b"
+  integrity sha512-kshN0e6rbUKp33A0sYXHLay6NvHiV84JLCKcwuO5AqQL4N75KhP6FdYmXvMFVikI1jDYiCji1EKN78SnwrDbsg==
   dependencies:
-    "@percy/config" "1.33.1"
-    "@percy/logger" "1.33.1"
-    "@percy/sdk-utils" "1.33.1"
+    "@percy/config" "1.33.2"
+    "@percy/logger" "1.33.2"
+    "@percy/sdk-utils" "1.33.2"
     systeminformation "^5.31.6"
 
-"@percy/sdk-utils@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/sdk-utils/-/sdk-utils-1.33.1.tgz#1ed8960d83938924364a75d4fce3785e6e7df730"
-  integrity sha512-sPNTXMcaYlfZ4ZoaBd7bhqQtadLWKyvkZDQPhkqsZnPM5M2Xtw1IlDYIBRxIDz9NxIndxo2FOSulRyebZiNieA==
+"@percy/sdk-utils@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/sdk-utils/-/sdk-utils-1.33.2.tgz#92b870071ffe01e02109b813de2eda19c4005910"
+  integrity sha512-8p9heEWBLwe+RLyV9/fsAnh60eZL5HwP34lGoXlQ6hDjuFlEjI9Mvct+nzwHbIGLhu2+iS+zt9mne3gswJFzoQ==
   dependencies:
     pac-proxy-agent "^7.0.2"
 
-"@percy/webdriver-utils@1.33.1":
-  version "1.33.1"
-  resolved "https://registry.yarnpkg.com/@percy/webdriver-utils/-/webdriver-utils-1.33.1.tgz#74bfafa35dccbf5e999e35b03dd6dc1c00c83531"
-  integrity sha512-BAM9Eb26ODmufC726EEusFZWWT9LlA7fr7UNVQyXYSHEa7M6U1cYSVX3FVGydOjCwCYtQ0KuEt6y7ex2mcTjFQ==
+"@percy/webdriver-utils@1.33.2":
+  version "1.33.2"
+  resolved "https://registry.yarnpkg.com/@percy/webdriver-utils/-/webdriver-utils-1.33.2.tgz#6e30f4401aee36e5876f295035c13d9742f9b141"
+  integrity sha512-Begyl0xigNXvOmsME7QyDi3yVVPKlNdhQnuGhDwqkWeohZaLC76K+BPnG4S7Vg3wwcXVR2iFDL0TsA1rcclhog==
   dependencies:
-    "@percy/config" "1.33.1"
-    "@percy/sdk-utils" "1.33.1"
+    "@percy/config" "1.33.2"
+    "@percy/sdk-utils" "1.33.2"
 
 "@pnpm/crypto.base32-hash@1.0.1":
   version "1.0.1"
@@ -2670,11 +2652,6 @@
   resolved "https://registry.yarnpkg.com/@types/deep-eql/-/deep-eql-4.0.2.tgz#334311971d3a07121e7eb91b684a605e7eea9cbd"
   integrity sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==
 
-"@types/esrecurse@^4.3.1":
-  version "4.3.1"
-  resolved "https://registry.yarnpkg.com/@types/esrecurse/-/esrecurse-4.3.1.tgz#6f636af962fbe6191b830bd676ba5986926bccec"
-  integrity sha512-xJBAbDifo5hpffDBuHl0Y8ywswbiAp/Wi7Y/GtAgSlZyIABppyurxVueOPE8LUQOxdlgi6Zqce7uoEpqNTeiUw==
-
 "@types/estree@*", "@types/estree@^1.0.0", "@types/estree@^1.0.11", "@types/estree@^1.0.6", "@types/estree@^1.0.8", "@types/estree@^1.0.9":
   version "1.0.11"
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.11.tgz#34689679c1d4868100519b746d3f9d21d4a6954b"
@@ -3254,35 +3231,35 @@
   resolved "https://registry.yarnpkg.com/@vitest/spy/-/spy-5.1.2.tgz#8b072c4c9981e180d67ea19edb234cc535362384"
   integrity sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA==
 
-"@volar/language-core@2.4.30":
-  version "2.4.30"
-  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.30.tgz#1ed3f5b927f71ec9a9f72629c6c1b3fc6e1ab947"
-  integrity sha512-73fjwEV8wat6aOZ6U/y/hqtE30ocrIWECg67b0txGczOMNw+MffLmvJ5fnFfN9drVUEYZzLdaNo6VAy6G6avMw==
+"@volar/language-core@2.4.34":
+  version "2.4.34"
+  resolved "https://registry.yarnpkg.com/@volar/language-core/-/language-core-2.4.34.tgz#e88404a812a205924f66c299c5f43c2dc79e4a33"
+  integrity sha512-Em1hlNRBcOVei+aVKP0YA6XFDxdLItzhfPnGsGKVSqH1ReGzWxhRYbSHkwyFY9fXwU5YVGquVxclkaRnG+Z5Uw==
   dependencies:
-    "@volar/source-map" "2.4.30"
+    "@volar/source-map" "2.4.34"
 
-"@volar/language-service@2.4.30":
-  version "2.4.30"
-  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.30.tgz#1901253c457e3bb51c2ad7b7bafc1d36db7864fe"
-  integrity sha512-w/xDsASiqC71ggCOm7sTDXDNk/l72XEptodeRC68tgZ0e5QM4hM3zAqBGC7mBctvhrpYwKfMG+t9xcUo2hEFtA==
+"@volar/language-service@2.4.34":
+  version "2.4.34"
+  resolved "https://registry.yarnpkg.com/@volar/language-service/-/language-service-2.4.34.tgz#720d57a903616c528e0bdf8c36d2c26f18f1a5ff"
+  integrity sha512-Stgf8/XK1LAlb8L/3F3PiSjPGMQDPhazAPK2Wf76NzsKqJYTLd95zLs4c/T22gRgtKEQTe6xCS+FBldMOMaDhw==
   dependencies:
-    "@volar/language-core" "2.4.30"
+    "@volar/language-core" "2.4.34"
     vscode-languageserver-protocol "^3.17.5"
     vscode-languageserver-textdocument "^1.0.11"
     vscode-uri "^3.0.8"
 
-"@volar/source-map@2.4.30":
-  version "2.4.30"
-  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.30.tgz#2199701655ce4bfafb963d64f16125ed4fff2ee8"
-  integrity sha512-zym1ob/KwDDyN+0jGVtxwbxJSRRnUvv5HspCtz3yEfVVdCG4/dzxJktMGPAgemqRuVs81O0o/y0q3qOUErR8kg==
+"@volar/source-map@2.4.34":
+  version "2.4.34"
+  resolved "https://registry.yarnpkg.com/@volar/source-map/-/source-map-2.4.34.tgz#74b04edbf85ee6b20394db89a774a3b8c1b87955"
+  integrity sha512-UA2cdY/GcxSBxSHNKKKRRTxnMbjuLUdn0L5PIYEptWX+kJasHxxirnZa61UMuKINH4dWMP7JbdvrBaHehO0ZRw==
 
-"@volar/typescript@2.4.30":
-  version "2.4.30"
-  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.30.tgz#02b379775b5516898e23745d1bc0e954227edbc4"
-  integrity sha512-/DgA5tgYFPfrLFuSjIMXMGHk1LQv2+P8eny6+BhGNzFJELWIW7UZlc56ZLIRFhLsPpMfIFxM8/HvOPBggrjTZg==
+"@volar/typescript@2.4.34":
+  version "2.4.34"
+  resolved "https://registry.yarnpkg.com/@volar/typescript/-/typescript-2.4.34.tgz#abb8bf07653667b2f4eebc5d2af4e7a8f260d9bb"
+  integrity sha512-Hl+iIEZERRbDT0ijHujUj8Q0D8puGTFACD7zNvcRkMGtLB/Qdm7I9gCUEUsjbQmu8lskHAV20ok9LpLV0Qt9vQ==
   dependencies:
-    "@volar/language-core" "2.4.30"
-    "@volar/language-service" "2.4.30"
+    "@volar/language-core" "2.4.34"
+    "@volar/language-service" "2.4.34"
     path-browserify "^1.0.1"
     vscode-uri "^3.0.8"
 
@@ -3392,12 +3369,12 @@
   resolved "https://registry.yarnpkg.com/@vue/devtools-shared/-/devtools-shared-8.2.1.tgz#26524e9e12fd205bcd5477cf3b5e9a17b876aeac"
   integrity sha512-Fkac7lUdGReh6pVOi3AYPRGe82LQqRmAfThW7RRligOAP0ZA/Z1z9XLHDM9dv34pV2HRc79DK8uKPeG2fLnA/g==
 
-"@vue/language-core@3.3.14":
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/@vue/language-core/-/language-core-3.3.14.tgz#09151cb4f629919fae5bbfdfb9ff861fc6a89b93"
-  integrity sha512-kRB+3hHg0c+BdD1XLAvwjVMQd5pC05zijSlPDRI3ERvC/s04JlRs5upy2KjeMg/9m9oD5zuMVh9yVvkKfZqoJg==
+"@vue/language-core@3.4.3":
+  version "3.4.3"
+  resolved "https://registry.yarnpkg.com/@vue/language-core/-/language-core-3.4.3.tgz#ee5e51af5e664e0338d87f135ec6a414263c6b4c"
+  integrity sha512-XfAZ1vbY5zdarKXVrgIqC8QzYsH6Trj9SH3lqEE/XOKx1YQNop26p5ylk8RatqMEhG1APzRX9luHc3dr3GDzfg==
   dependencies:
-    "@volar/language-core" "2.4.30"
+    "@volar/language-core" "2.4.34"
     "@vue/compiler-dom" "^3.5.0"
     "@vue/shared" "^3.5.0"
     alien-signals "^3.2.1"
@@ -3835,10 +3812,10 @@ brace-expansion@^1.1.7:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
 
-brace-expansion@^2.0.2:
-  version "2.1.7"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-2.1.7.tgz#14ea3836731823bb24740225ea43b941b436f9d1"
-  integrity sha512-uZbew1NqdmPDTMJ8ah1y+b+9QEJrfkXFk3RcTQw3X0jW/xRUvFKsg1CfQdSYGdTbXZWExtU3J3ccxtnfw1Fi0g==
+brace-expansion@^2.0.1:
+  version "2.1.8"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-2.1.8.tgz#b4cf1e18069418e97732d5f30b39bb321c41bd9b"
+  integrity sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==
   dependencies:
     balanced-match "^1.0.0"
 
@@ -4808,14 +4785,12 @@ eslint-processor-vue-blocks@^2.0.0:
   resolved "https://registry.yarnpkg.com/eslint-processor-vue-blocks/-/eslint-processor-vue-blocks-2.0.0.tgz#b06a2e2bdefda75792e9fc9f00a9de305e657472"
   integrity sha512-u4W0CJwGoWY3bjXAuFpc/b6eK3NQEI8MoeW7ritKj3G3z/WtHrKjkqf+wk8mPEy5rlMGS+k6AZYOw2XBoN/02Q==
 
-"eslint-scope@^8.2.0 || ^9.0.0", eslint-scope@^9.1.2:
-  version "9.1.2"
-  resolved "https://registry.yarnpkg.com/eslint-scope/-/eslint-scope-9.1.2.tgz#b9de6ace2fab1cff24d2e58d85b74c8fcea39802"
-  integrity sha512-xS90H51cKw0jltxmvmHy2Iai1LIqrfbw57b79w/J7MfvDfkIkFZ+kj6zC3BjtUwh150HsSSdxXZcsuv72miDFQ==
+"eslint-scope@^8.2.0 || ^9.0.0", eslint-scope@^9.1.3:
+  version "9.1.3"
+  resolved "https://registry.yarnpkg.com/eslint-scope/-/eslint-scope-9.1.3.tgz#e47c587fc81343c4ac08390d241775203adf3582"
+  integrity sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==
   dependencies:
-    "@types/esrecurse" "^4.3.1"
     "@types/estree" "^1.0.8"
-    esrecurse "^4.3.0"
     estraverse "^5.2.0"
 
 eslint-visitor-keys@^3.4.3:
@@ -4833,10 +4808,10 @@ eslint-visitor-keys@^4.2.1:
   resolved "https://registry.yarnpkg.com/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz#4cfea60fe7dd0ad8e816e1ed026c1d5251b512c1"
   integrity sha512-Uhdk5sfqcee/9H/rCOJikYz67o0a2Tw2hGRPOG2Y1R2dg7brRe1uG0yaNQDHu+TO/uQPF/5eCapvYSmHUjt7JQ==
 
-eslint@^10.16.0:
-  version "10.16.0"
-  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.16.0.tgz#2e0ea3be9faded0cba3862057513d9da2a12d1f8"
-  integrity sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==
+eslint@^10.17.0:
+  version "10.17.0"
+  resolved "https://registry.yarnpkg.com/eslint/-/eslint-10.17.0.tgz#f5b1a41ed173da12a395dc714e2b647f302a425a"
+  integrity sha512-R1P81bAAOJ6qFbOHejCVcrTNSYJkXGLeCbl5Uv6nCUmJwZ5VhCMp/69aFerVxFLe2hfD14vudMFsI9JeLmoMgQ==
   dependencies:
     "@eslint-community/eslint-utils" "^4.8.0"
     "@eslint-community/regexpp" "^4.12.2"
@@ -4852,7 +4827,7 @@ eslint@^10.16.0:
     cross-spawn "^7.0.6"
     debug "^4.3.2"
     escape-string-regexp "^4.0.0"
-    eslint-scope "^9.1.2"
+    eslint-scope "^9.1.3"
     eslint-visitor-keys "^5.0.1"
     espree "^11.2.0"
     esquery "^1.7.0"
@@ -4898,13 +4873,6 @@ esquery@^1.6.0, esquery@^1.7.0:
   integrity sha512-Ap6G0WQwcU/LHsvLwON1fAQX9Zp0A2Y6Y/cJBl9r/JbW90Zyg4/zbG6zzKa2OTALELarYHmKu0GhpM5EO+7T0g==
   dependencies:
     estraverse "^5.1.0"
-
-esrecurse@^4.3.0:
-  version "4.3.0"
-  resolved "https://registry.yarnpkg.com/esrecurse/-/esrecurse-4.3.0.tgz#7ad7964d679abb28bee72cec63758b1c5d2c9921"
-  integrity sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag==
-  dependencies:
-    estraverse "^5.2.0"
 
 estraverse@^5.1.0, estraverse@^5.2.0, estraverse@^5.3.0:
   version "5.3.0"
@@ -4975,10 +4943,10 @@ exsolve@^1.0.8, exsolve@^1.1.1, exsolve@^1.1.3, exsolve@^1.2.0:
   resolved "https://registry.yarnpkg.com/exsolve/-/exsolve-1.2.0.tgz#b04645ff58c203984e2f06fd19d2551c914c78ca"
   integrity sha512-h1pQPR9XoeSMdntRNCjyTznaume4UpfXrULBnlkZ2CUM/G5eSa+pBByGldO5uR8dxbPC+OuJXsPPNf+JZ81ADg==
 
-fake-indexeddb@^6.2.7:
-  version "6.2.8"
-  resolved "https://registry.yarnpkg.com/fake-indexeddb/-/fake-indexeddb-6.2.8.tgz#79593572cf4dc670128d439a937956716bfd546d"
-  integrity sha512-mpVW/HLUqwKXJ6F/s0hMgdK1eQfM4ncTHDioNGHWL0WKV3VcZCoZq1NKgboBbAge07aRCO7L48yziKssL59XEQ==
+fake-indexeddb@^6.2.9:
+  version "6.2.9"
+  resolved "https://registry.yarnpkg.com/fake-indexeddb/-/fake-indexeddb-6.2.9.tgz#137b8c54d76f61ecbc45d8703cbf0ffa753ab056"
+  integrity sha512-riYRHgdGy2MzV5yqahreP5RmPUFNSQqQvJo1NfJri+p3OjBE9x1wF4xx1Ibvr47AZEjHOsBUVSLl5ihaGkmEWg==
 
 fast-deep-equal@^3.1.1, fast-deep-equal@^3.1.3:
   version "3.1.3"
@@ -5035,7 +5003,7 @@ fast-wrap-ansi@^0.2.0:
   dependencies:
     fast-string-width "^3.0.2"
 
-fast-xml-parser@^4.4.1:
+fast-xml-parser@^4.5.7:
   version "4.5.7"
   resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-4.5.7.tgz#ba3479a1eca8abf2cc3e54af254fae6f1f115021"
   integrity sha512-a6Qh1RMCNbSrU1+sAyAAZH3rTe+OaWJbNZIq0S+ifZciUUOQtlVxBJwoTUE2bYhysmG/RYyI5WJFIKdBahJdrQ==
@@ -6236,12 +6204,12 @@ minimatch@^3.1.1:
   dependencies:
     brace-expansion "^1.1.7"
 
-minimatch@^9.0.0:
-  version "9.0.9"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-9.0.9.tgz#9b0cb9fcb78087f6fd7eababe2511c4d3d60574e"
-  integrity sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==
+minimatch@^5.1.9:
+  version "5.1.9"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-5.1.9.tgz#1293ef15db0098b394540e8f9f744f9fda8dee4b"
+  integrity sha512-7o1wEA2RyMP7Iu7GNba9vc0RWWGACJOCZBJX2GJWip0ikV+wcOsgVuY9uE8CPiyQhkGFSlhuSkZPavN7u1c2Fw==
   dependencies:
-    brace-expansion "^2.0.2"
+    brace-expansion "^2.0.1"
 
 minimist@^1.2.6:
   version "1.2.8"
@@ -6798,10 +6766,10 @@ pac-resolver@^7.0.1:
     degenerator "^5.0.0"
     netmask "^2.0.2"
 
-package-manager-detector@^1.8.0, package-manager-detector@^1.9.0:
-  version "1.9.0"
-  resolved "https://registry.yarnpkg.com/package-manager-detector/-/package-manager-detector-1.9.0.tgz#217ed03645bfeb563e9efce4c5bbbfbb652754ab"
-  integrity sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==
+package-manager-detector@^1.10.0, package-manager-detector@^1.8.0, package-manager-detector@^1.9.0:
+  version "1.10.0"
+  resolved "https://registry.yarnpkg.com/package-manager-detector/-/package-manager-detector-1.10.0.tgz#815bb3367702384c6f48d044ccc1c4f99bcc7048"
+  integrity sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==
 
 packageurl-js@2.0.1:
   version "2.0.1"
@@ -7603,11 +7571,6 @@ signal-exit@^4.1.0:
   resolved "https://registry.yarnpkg.com/signal-exit/-/signal-exit-4.1.0.tgz#952188c1cbd546070e2dd20d0f41c0ae0530cb04"
   integrity sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==
 
-sisteransi@^1.0.5:
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-1.0.5.tgz#134d681297756437cc05ca01370d3a7a571075ed"
-  integrity sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==
-
 sisteransi@^2.0.0:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/sisteransi/-/sisteransi-2.0.1.tgz#e35ee866d04987fc861b13305f6efb2e0d8896db"
@@ -7964,10 +7927,10 @@ tinyclip@^1.0.3:
   resolved "https://registry.yarnpkg.com/tinyclip/-/tinyclip-1.0.3.tgz#828333bd904eca37e60363ce21d888e21d6351c3"
   integrity sha512-nTv2raKFMzGG6JJp0lpNDsRPdfFE6UHlu2rVEjXo8vkx1ZS3LW2CVXqIaLu8xZlu+6tbFs9V58Qc/Jmk/Ii7wA==
 
-tinyexec@^1.2.4, tinyexec@^1.3.1, tinyexec@^1.4.0:
-  version "1.5.1"
-  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.5.1.tgz#e82b1a23469fd53ea259c55b0c3fca77c539f234"
-  integrity sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==
+tinyexec@^1.2.4, tinyexec@^1.3.1, tinyexec@^1.4.0, tinyexec@^1.5.1:
+  version "1.6.0"
+  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.6.0.tgz#aad3cc5d35fd1e02730d4d4f85452122dba22984"
+  integrity sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==
 
 tinyglobby@^0.2.15, tinyglobby@^0.2.16, tinyglobby@^0.2.17:
   version "0.2.17"
@@ -8546,13 +8509,13 @@ vue-router@^5.5.3:
     unplugin "^3.7.0"
     unplugin-utils "^0.3.2"
 
-vue-tsc@3.3.14:
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/vue-tsc/-/vue-tsc-3.3.14.tgz#ad8429ce963e4c74a74f3da5f2ad9a30dab79697"
-  integrity sha512-URAu2H9AuMZMg9GCgnqbaHHHd8pBZRAwNV2e2yYS8VDsoTVXHiOSo663OS6DkEvauQ2yixn5TPFJ9WV9QIspkA==
+vue-tsc@3.4.3:
+  version "3.4.3"
+  resolved "https://registry.yarnpkg.com/vue-tsc/-/vue-tsc-3.4.3.tgz#bac1e17c0af306dcaaaba4cb6f931e4ff84db51b"
+  integrity sha512-R7/65dXGOWkfE66xu4QX64KI24GtfNKUvtd718vWNVIMuSl9pqXdbHhBWahsqxEx2TKVOhPxApvme3pVMJqStQ==
   dependencies:
-    "@volar/typescript" "2.4.30"
-    "@vue/language-core" "3.3.14"
+    "@volar/typescript" "2.4.34"
+    "@vue/language-core" "3.4.3"
 
 vue@3.5.47, vue@^3.4.5, vue@^3.5.46:
   version "3.5.47"
